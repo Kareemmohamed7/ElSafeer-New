@@ -1,0 +1,3824 @@
+{
+ "subs_extra": {
+  "المنظفات": [
+   "مزيلات الدهون",
+   "منظفات المطبخ"
+  ],
+  "الورقيات": [
+   "مناديل وجه",
+   "مناديل مبللة",
+   "فوط سفرة",
+   "أكياس ورقية"
+  ],
+  "مستحضرات التجميل": [
+   "العناية بالبشرة",
+   "الشامبو والبلسم",
+   "كريمات الجسم",
+   "مزيلات العرق",
+   "العناية بالشعر",
+   "مستحضرات المكياج",
+   "العطور",
+   "أدوات العناية الشخصية"
+  ]
+ },
+ "products": [
+  {
+   "src_id": 1,
+   "category": "المنظفات",
+   "sub": "صابون سائل وهاند واش",
+   "name": "ديفا هاند واش",
+   "brand": "ديفا",
+   "images": [
+    {
+     "url": "/uploads/s001.jpg",
+     "label": "اكو مارين 500مل"
+    },
+    {
+     "url": "/uploads/s002.jpg",
+     "label": "ريلاكس 500مل"
+    },
+    {
+     "url": "/uploads/s003.jpg",
+     "label": "فاميلي كير 500مل"
+    },
+    {
+     "url": "/uploads/s004.jpg",
+     "label": "فريش 500مل"
+    },
+    {
+     "url": "/uploads/s005.jpg",
+     "label": "نعومه جلسرين 500مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "اكو مارين 500مل",
+     "image": "/uploads/s001.jpg",
+     "price": 25,
+     "label_en": "Aqua Marine 500 ml"
+    },
+    {
+     "label": "ريلاكس 500مل",
+     "image": "/uploads/s002.jpg",
+     "price": 25,
+     "label_en": "Relax 500 ml"
+    },
+    {
+     "label": "فاميلي كير 500مل",
+     "image": "/uploads/s003.jpg",
+     "price": 25,
+     "label_en": "Family Care 500 ml"
+    },
+    {
+     "label": "فريش 500مل",
+     "image": "/uploads/s004.jpg",
+     "price": 25,
+     "label_en": "Fresh 500 ml"
+    },
+    {
+     "label": "نعومه جلسرين 500مل",
+     "image": "/uploads/s005.jpg",
+     "price": 25,
+     "label_en": "Glycerin Softness 500 ml"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Diva Hand Wash"
+  },
+  {
+   "src_id": 2,
+   "category": "المنظفات",
+   "sub": "صابون سائل وهاند واش",
+   "name": "ديفا هاند واش (غيار)",
+   "brand": "ديفا",
+   "images": [],
+   "variants": [
+    {
+     "label": "500 مل",
+     "image": "",
+     "price": 25,
+     "label_en": "500 ml"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الكلمة مكتوبة \"عيار\" وأنا قريتها \"غيار\" (refill) | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Diva Hand Wash ( Refill )"
+  },
+  {
+   "src_id": 3,
+   "category": "المنظفات",
+   "sub": "صابون سائل وهاند واش",
+   "name": "هاند واش فريدا",
+   "brand": "فريدا",
+   "images": [],
+   "variants": [
+    {
+     "label": "500مل",
+     "image": "",
+     "price": 25,
+     "label_en": "500 ml"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Hand Wash Frida"
+  },
+  {
+   "src_id": 4,
+   "category": "المنظفات",
+   "sub": "صابون سائل وهاند واش",
+   "name": "هاند واش موريرا",
+   "brand": "موريرا",
+   "images": [
+    {
+     "url": "/uploads/s006.jpg",
+     "label": "مود هاند ووش تاهيتى 500 مل"
+    },
+    {
+     "url": "/uploads/s007.jpg",
+     "label": "مود هاند ووش فيينا 500 مل"
+    },
+    {
+     "url": "/uploads/s008.jpg",
+     "label": "مود هاند ووش كايرو 500 مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "500مل",
+     "image": "",
+     "price": 25,
+     "label_en": "500 ml"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "اسم البراند مش واضح | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Hand Wash Moreira"
+  },
+  {
+   "src_id": 5,
+   "category": "المنظفات",
+   "sub": "صابون سائل وهاند واش",
+   "name": "هاند واش سكاي",
+   "brand": "سكاي",
+   "images": [
+    {
+     "url": "/uploads/s009.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s010.jpg",
+     "label": "Sky Soft Touch Hand Wash 1 liter - Dr. AbuElnasr"
+    },
+    {
+     "url": "/uploads/s011.jpg",
+     "label": "سكاي صابون لليدين - لمسة ناعمة - 1 لتر"
+    }
+   ],
+   "variants": [
+    {
+     "label": "لتر",
+     "image": "",
+     "price": 45,
+     "label_en": "1 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Hand Wash Sky"
+  },
+  {
+   "src_id": 6,
+   "category": "المنظفات",
+   "sub": "منظفات الأرضيات",
+   "name": "بريكس منظف أرضيات",
+   "brand": "بريكس",
+   "images": [
+    {
+     "url": "/uploads/s012.jpg",
+     "label": "بالصنوبر 3لتر"
+    },
+    {
+     "url": "/uploads/s013.jpg",
+     "label": "بالصنوبر 730 مل"
+    },
+    {
+     "url": "/uploads/s014.jpg",
+     "label": "بالليمون 730 مل"
+    },
+    {
+     "url": "/uploads/s015.jpg",
+     "label": "بالياسمين 730 مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "بالصنوبر 3لتر",
+     "image": "/uploads/s012.jpg",
+     "price": 105,
+     "label_en": "Pine 3 L"
+    },
+    {
+     "label": "بالصنوبر 730 مل",
+     "image": "/uploads/s013.jpg",
+     "price": 35,
+     "label_en": "Pine 730 ml"
+    },
+    {
+     "label": "بالليمون 730 مل",
+     "image": "/uploads/s014.jpg",
+     "price": 35,
+     "label_en": "Lemon 730 ml"
+    },
+    {
+     "label": "بالياسمين 730 مل",
+     "image": "/uploads/s015.jpg",
+     "price": 35,
+     "label_en": "Jasmine 730 ml"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "البراند والحجم مش واضحين",
+   "name_en": "Brix Floor Cleaner"
+  },
+  {
+   "src_id": 7,
+   "category": "المنظفات",
+   "sub": "منظفات الأرضيات",
+   "name": "جنرال منظف أرضيات",
+   "brand": "جنيرال",
+   "images": [
+    {
+     "url": "/uploads/s016.jpg",
+     "label": "ارضيات بلافندر 3لتر"
+    },
+    {
+     "url": "/uploads/s017.jpg",
+     "label": "بالفواكهه 730 مل"
+    },
+    {
+     "url": "/uploads/s018.jpg",
+     "label": "باللافندر 730 مل"
+    },
+    {
+     "url": "/uploads/s019.jpg",
+     "label": "بالياسمين 730 مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "ارضيات بلافندر 3لتر",
+     "image": "/uploads/s016.jpg",
+     "price": 105,
+     "label_en": "Floor Blafndr 3 L"
+    },
+    {
+     "label": "بالفواكهه 730 مل",
+     "image": "/uploads/s017.jpg",
+     "price": 35,
+     "label_en": "Fruits 730 ml"
+    },
+    {
+     "label": "باللافندر 730 مل",
+     "image": "/uploads/s018.jpg",
+     "price": 35,
+     "label_en": "Lavender 730 ml"
+    },
+    {
+     "label": "بالياسمين 730 مل",
+     "image": "/uploads/s019.jpg",
+     "price": 35,
+     "label_en": "Jasmine 730 ml"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "مكتوب بعلامة \"نفس السطر\"",
+   "name_en": "General Floor Cleaner"
+  },
+  {
+   "src_id": 8,
+   "category": "المنظفات",
+   "sub": "منظفات الأرضيات",
+   "name": "منظف أرضيات جيت",
+   "brand": "جيت",
+   "images": [],
+   "variants": [
+    {
+     "label": "450 مل",
+     "image": "",
+     "price": 25,
+     "label_en": "450 ml"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "مكتوب بعلامة \"نفس السطر\"، والاسم مش واضح | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Floor Cleaner Jet"
+  },
+  {
+   "src_id": 9,
+   "category": "المنظفات",
+   "sub": "سائل استحمام (شاور)",
+   "name": "شاور ريفولي",
+   "brand": "ريفولي",
+   "images": [
+    {
+     "url": "/uploads/s020.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s021.jpg",
+     "label": "ريفولى شاور جل 500مل (تشكيلة)"
+    },
+    {
+     "url": "/uploads/s022.jpg",
+     "label": "ريفولي شاور جيل 500 مل انواع SPED"
+    },
+    {
+     "url": "/uploads/s023.jpg",
+     "label": "شاور جل ريفولي بالصبار وزهرة البابونج، 3 لتر . الغزاوي"
+    },
+    {
+     "url": "/uploads/s024.jpg",
+     "label": "شاور جل ريفولي بالياسمين والبنفسج، 1 لتر . الغزاوي"
+    },
+    {
+     "url": "/uploads/s025.jpg",
+     "label": "شاور جل ريفولي بمسك الروم والفانيليا ، 500 مل . الغزاوي"
+    },
+    {
+     "url": "/uploads/s026.jpg",
+     "label": "شاور جل مسك الروم والفانيليا من ريفولي، 1 لتر الغزاوي"
+    }
+   ],
+   "variants": [
+    {
+     "label": "1 لتر",
+     "image": "",
+     "price": 60,
+     "label_en": "1 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "مش متأكد إنه شاور جل أو سائل تاني | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Shower Rivoli"
+  },
+  {
+   "src_id": 10,
+   "category": "المنظفات",
+   "sub": "سائل استحمام (شاور)",
+   "name": "شاور فريدا",
+   "brand": "فريدا",
+   "images": [
+    {
+     "url": "/uploads/s027.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s028.jpg",
+     "label": "شاور جل استحمام فريدا | سيزما"
+    },
+    {
+     "url": "/uploads/s029.jpg",
+     "label": "شاور جل فريدا صن شاين بزيت جوز الهند والارجان ، 650 مل . الغزاوي"
+    },
+    {
+     "url": "/uploads/s030.jpg",
+     "label": "شاور جل فريدا مون لايت بزيت جوز الهند والارجان ، 650 مل . الغزاوي"
+    },
+    {
+     "url": "/uploads/s031.jpg",
+     "label": "فريدا شاور جل 650 مل"
+    },
+    {
+     "url": "/uploads/s032.jpg",
+     "label": "فريدا شاور جل سويت داي 650 مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "3 لتر",
+     "image": "",
+     "price": 135,
+     "label_en": "3 L"
+    },
+    {
+     "label": "650 مل",
+     "image": "",
+     "price": 45,
+     "label_en": "650 ml"
+    },
+    {
+     "label": "1.25 لتر",
+     "image": "",
+     "price": 70,
+     "label_en": "1.25 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الأحجام تحت بعض ومش واضح أي حجم لأي منتج | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Shower Frida"
+  },
+  {
+   "src_id": 11,
+   "category": "المنظفات",
+   "sub": "سائل استحمام (شاور)",
+   "name": "شاور بيوريزا",
+   "brand": "بيوريزا",
+   "images": [
+    {
+     "url": "/uploads/s033.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s034.jpg",
+     "label": "بيوريزا شاور جيل كريمي جوافة 1 لتر"
+    },
+    {
+     "url": "/uploads/s035.jpg",
+     "label": "بيوريزا شاور جيل كريمي خمرة 1 لتر"
+    },
+    {
+     "url": "/uploads/s036.jpg",
+     "label": "بيوريزا شاور جيل كريمي خوخ 1 لتر"
+    },
+    {
+     "url": "/uploads/s037.jpg",
+     "label": "بيوريزا شاور جيل كريمي لافندر 1 لتر"
+    },
+    {
+     "url": "/uploads/s038.jpg",
+     "label": "بيوريزا شاور جيل كريمي نعناع 1 لتر"
+    },
+    {
+     "url": "/uploads/s039.jpg",
+     "label": "بيوريزا شاور جيل كريمي ورد ابيض 1 لتر"
+    },
+    {
+     "url": "/uploads/s040.jpg",
+     "label": "بيوريزا شاور جيل كريمي ورد ازرق 1 لتر"
+    },
+    {
+     "url": "/uploads/s041.jpg",
+     "label": "بيوريزا شاور جيل كريمي يارا 1 لتر"
+    }
+   ],
+   "variants": [
+    {
+     "label": "1 لتر",
+     "image": "",
+     "price": 60,
+     "label_en": "1 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Shower Pureza"
+  },
+  {
+   "src_id": 12,
+   "category": "المنظفات",
+   "sub": "سائل استحمام (شاور)",
+   "name": "شاور دوش",
+   "brand": "دوش",
+   "images": [
+    {
+     "url": "/uploads/s042.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s043.jpg",
+     "label": "دوش شاور جيل موف 600 مل"
+    },
+    {
+     "url": "/uploads/s044.jpg",
+     "label": "شاور جل دوش كريمي مرطب برائحة منعشه، 1.8 لتر . الغزاوي"
+    },
+    {
+     "url": "/uploads/s045.jpg",
+     "label": "شاور جل دوش نسيم عطري، 1.8 لتر الغزاوي"
+    },
+    {
+     "url": "/uploads/s046.jpg",
+     "label": "شاور جل فريش من دوش، 1 لتر الغزاوي"
+    },
+    {
+     "url": "/uploads/s047.jpg",
+     "label": "شاور جل معطر ومنعش للجسم برائحة نسيم عطري من دوش، 600 مل الغزاوي"
+    }
+   ],
+   "variants": [
+    {
+     "label": "1 لتر",
+     "image": "",
+     "price": 60,
+     "label_en": "1 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم مش واضح | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Shower Dush"
+  },
+  {
+   "src_id": 13,
+   "category": "المنظفات",
+   "sub": "سائل استحمام (شاور)",
+   "name": "شاور بلو",
+   "brand": "بلو",
+   "images": [
+    {
+     "url": "/uploads/s048.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s049.jpg",
+     "label": "Blue Line Classic Fragrance Shower Gel - 1000ml"
+    },
+    {
+     "url": "/uploads/s050.jpg",
+     "label": "Blue Line Crazy Fragrance Shower Gel - 1000ml"
+    },
+    {
+     "url": "/uploads/s051.jpg",
+     "label": "Blue Line Shower Gel - Day Refreshment 1000 ml - Dr. AbuElnasr"
+    },
+    {
+     "url": "/uploads/s052.jpg",
+     "label": "اشتري بلو لاين شاور جل عطور شرقية احمر 1000 مل من موقع دواء.مصر Dawaaegypt.com، منتجات أصلية 100% بالضمان."
+    }
+   ],
+   "variants": [
+    {
+     "label": "1 لتر",
+     "image": "",
+     "price": 60,
+     "label_en": "1 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Shower Blue"
+  },
+  {
+   "src_id": 14,
+   "category": "المنظفات",
+   "sub": "سائل استحمام (شاور)",
+   "name": "شاور جل مود",
+   "brand": "مود",
+   "images": [
+    {
+     "url": "/uploads/s053.jpg",
+     "label": "الورده البريه"
+    },
+    {
+     "url": "/uploads/s054.jpg",
+     "label": "بالي"
+    },
+    {
+     "url": "/uploads/s055.jpg",
+     "label": "خليجي"
+    },
+    {
+     "url": "/uploads/s056.jpg",
+     "label": "دارك رجالي"
+    },
+    {
+     "url": "/uploads/s057.jpg",
+     "label": "سانتوريني"
+    },
+    {
+     "url": "/uploads/s058.jpg",
+     "label": "شوجر راش"
+    },
+    {
+     "url": "/uploads/s059.jpg",
+     "label": "شيري برست"
+    },
+    {
+     "url": "/uploads/s060.jpg",
+     "label": "فيينا"
+    },
+    {
+     "url": "/uploads/s061.jpg",
+     "label": "كايرو"
+    },
+    {
+     "url": "/uploads/s062.jpg",
+     "label": "لاتينو"
+    }
+   ],
+   "variants": [
+    {
+     "label": "الورده البريه",
+     "image": "/uploads/s053.jpg",
+     "price": 60,
+     "label_en": "Wild Rose"
+    },
+    {
+     "label": "بالي",
+     "image": "/uploads/s054.jpg",
+     "price": 60,
+     "label_en": "Bali"
+    },
+    {
+     "label": "خليجي",
+     "image": "/uploads/s055.jpg",
+     "price": 60,
+     "label_en": "Gulf"
+    },
+    {
+     "label": "دارك رجالي",
+     "image": "/uploads/s056.jpg",
+     "price": 60,
+     "label_en": "Dark Men"
+    },
+    {
+     "label": "سانتوريني",
+     "image": "/uploads/s057.jpg",
+     "price": 60,
+     "label_en": "Santorini"
+    },
+    {
+     "label": "شوجر راش",
+     "image": "/uploads/s058.jpg",
+     "price": 60,
+     "label_en": "Sugar Rush"
+    },
+    {
+     "label": "شيري برست",
+     "image": "/uploads/s059.jpg",
+     "price": 60,
+     "label_en": "Cherry Burst"
+    },
+    {
+     "label": "فيينا",
+     "image": "/uploads/s060.jpg",
+     "price": 60,
+     "label_en": "Vienna"
+    },
+    {
+     "label": "كايرو",
+     "image": "/uploads/s061.jpg",
+     "price": 60,
+     "label_en": "Cairo"
+    },
+    {
+     "label": "لاتينو",
+     "image": "/uploads/s062.jpg",
+     "price": 60,
+     "label_en": "Latino"
+    },
+    {
+     "label": "نايت للراجال",
+     "image": "",
+     "price": 60,
+     "label_en": "Night Llragal"
+    },
+    {
+     "label": "هاواي",
+     "image": "",
+     "price": 60,
+     "label_en": "Haway"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Shower Gel Mood"
+  },
+  {
+   "src_id": 15,
+   "category": "المنظفات",
+   "sub": "سائل استحمام (شاور)",
+   "name": "شاور دوليف",
+   "brand": "دوليف",
+   "images": [],
+   "variants": [
+    {
+     "label": "2 لتر",
+     "image": "",
+     "price": 100,
+     "label_en": "2 L"
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Shower Dolive"
+  },
+  {
+   "src_id": 16,
+   "category": "المنظفات",
+   "sub": "سائل استحمام (شاور)",
+   "name": "شاور لادليس",
+   "brand": "لادليس",
+   "images": [],
+   "variants": [
+    {
+     "label": "2 لتر",
+     "image": "",
+     "price": 100,
+     "label_en": "2 L"
+    },
+    {
+     "label": "1 لتر",
+     "image": "",
+     "price": 60,
+     "label_en": "1 L"
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله. مكتوبة مرتين بأحجام مختلفة",
+   "name_en": "Shower Ladies"
+  },
+  {
+   "src_id": 17,
+   "category": "المنظفات",
+   "sub": "سائل استحمام (شاور)",
+   "name": "شاور جنجا",
+   "brand": "جنجا",
+   "images": [],
+   "variants": [
+    {
+     "label": "1 لتر",
+     "image": "",
+     "price": 60,
+     "label_en": "1 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم مش واضح | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Shower Ginja"
+  },
+  {
+   "src_id": 18,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "بركيس مزيل بقع برطمان",
+   "brand": "بركيس مزيل بقع برطمان",
+   "images": [],
+   "variants": [
+    {
+     "label": "500 جم",
+     "image": "",
+     "price": 45,
+     "label_en": "500 g"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "البراند مش واضح (نفس كلمة الأرضيات) | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Barkis Stain Remover Jar"
+  },
+  {
+   "src_id": 19,
+   "category": "المنظفات",
+   "sub": "كلور ومزيلات بقع",
+   "name": "لهلوبه عجينه برطمان",
+   "brand": "لهلوبه عجينه برطمان",
+   "images": [],
+   "variants": [
+    {
+     "label": "1 كجم",
+     "image": "",
+     "price": 40,
+     "label_en": "1 kg"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "السطر ده مش واضح خالص | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Lahloba Paste Jar"
+  },
+  {
+   "src_id": 20,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "أوكس مسحوق",
+   "brand": "أوكس",
+   "images": [],
+   "variants": [
+    {
+     "label": "5ج",
+     "image": "",
+     "price": 250,
+     "label_en": "5 g"
+    },
+    {
+     "label": "10ج",
+     "image": "",
+     "price": 420,
+     "label_en": "10 g"
+    },
+    {
+     "label": "15ج",
+     "image": "",
+     "price": 570,
+     "label_en": "15 g"
+    },
+    {
+     "label": "20ج",
+     "image": "",
+     "price": 710,
+     "label_en": "20 g"
+    },
+    {
+     "label": "25ج",
+     "image": "",
+     "price": 840,
+     "label_en": "25 g"
+    },
+    {
+     "label": "كيلو",
+     "image": "",
+     "price": 75,
+     "label_en": "1 kg"
+    },
+    {
+     "label": "1.5 ك",
+     "image": "",
+     "price": 100,
+     "label_en": "1.5 kg"
+    },
+    {
+     "label": "2 كجم",
+     "image": "",
+     "price": 125,
+     "label_en": "2 kg"
+    },
+    {
+     "label": "2.5 كجم",
+     "image": "",
+     "price": 150,
+     "label_en": "2.5 kg"
+    },
+    {
+     "label": "4 كجم",
+     "image": "",
+     "price": 210,
+     "label_en": "4 kg"
+    },
+    {
+     "label": "5 كجم",
+     "image": "",
+     "price": 250,
+     "label_en": "5 kg"
+    },
+    {
+     "label": "6 كجم",
+     "image": "",
+     "price": 290,
+     "label_en": "6 kg"
+    },
+    {
+     "label": "9 كجم",
+     "image": "",
+     "price": 390,
+     "label_en": "9 kg"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الأرقام الأولى (5 لـ 30) مش واضحة هل هي جرام أو غير كده | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Ox Powder"
+  },
+  {
+   "src_id": 21,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "أوكسي جل",
+   "brand": "أوكس",
+   "images": [
+    {
+     "url": "/uploads/s063.jpg",
+     "label": "2.5لتر فاين معطر"
+    },
+    {
+     "url": "/uploads/s064.jpg",
+     "label": "3لتر بالزهور الشرقيه"
+    },
+    {
+     "url": "/uploads/s065.jpg",
+     "label": "لتر لافندر"
+    },
+    {
+     "url": "/uploads/s066.jpg",
+     "label": "لتر"
+    },
+    {
+     "url": "/uploads/s067.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s068.jpg",
+     "label": "Barwyshop - منظف غسيل جيل أوتوماتيك 3 كجم 1 قطعة أوكسى أرما Oxi صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s069.jpg",
+     "label": "Barwyshop - منظف غسيل جيل أوتوماتيك 900 جم لافندر 1 قطعة ألوان متعددة أوكسى Oxi صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s070.jpg",
+     "label": "أوكسي جل غسيل برائحة شرقية - 2.5 كجم"
+    },
+    {
+     "url": "/uploads/s071.jpg",
+     "label": "اوكسي جل أوتوماتيك للملابس البيضاء والالوان، برائحة نسيم العطور، 4 لتر الغزاوي"
+    }
+   ],
+   "variants": [
+    {
+     "label": "2.5لتر فاين معطر",
+     "image": "/uploads/s063.jpg",
+     "price": 150,
+     "label_en": "2.5 L Scented"
+    },
+    {
+     "label": "3لتر بالزهور الشرقيه",
+     "image": "/uploads/s064.jpg",
+     "price": 170,
+     "label_en": "3 L Oriental Flowers"
+    },
+    {
+     "label": "لتر لافندر",
+     "image": "/uploads/s065.jpg",
+     "price": 75,
+     "label_en": "1 L Lavender"
+    },
+    {
+     "label": "لتر",
+     "image": "/uploads/s066.jpg",
+     "price": 75,
+     "label_en": "1 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الحجم 2.5 لتر مش واضح",
+   "name_en": "Oxi Gel"
+  },
+  {
+   "src_id": 22,
+   "category": "المنظفات",
+   "sub": "أقراص وكبسولات غسالة",
+   "name": "أوكس كبسولات غسالة",
+   "brand": "أوكس",
+   "images": [],
+   "variants": [
+    {
+     "label": "30 قرص",
+     "image": "",
+     "price": 120,
+     "label_en": "30 tablets"
+    },
+    {
+     "label": "40 قرص",
+     "image": "",
+     "price": 160,
+     "label_en": "40 tablets"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الأرقام مش واضحة | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Ox Washing Capsules"
+  },
+  {
+   "src_id": 23,
+   "category": "المنظفات",
+   "sub": "منعم ومعطر ملابس",
+   "name": "أوكس اوكسي منعم ملابس",
+   "brand": "أوكس",
+   "images": [
+    {
+     "url": "/uploads/s072.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s073.jpg",
+     "label": "Barwyshop - منعم ملابس 3 لتر 1 قطعة ألوان متعددة أوكسى Oxi صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s074.jpg",
+     "label": "Barwyshop - منعم ملابس مركز 30 غسلة 1.5 لتر 1 قطعة ألوان متعددة أوكسى أرما Oxi صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s075.jpg",
+     "label": "Barwyshop - منعم ملابس نسيم الوادى 1 لتر 1 قطعة ألوان متعددة أوكسى Oxi صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s076.jpg",
+     "label": "اشتري اوكسى منعم ملابس نسيم الوادى ازرق 2 لتر من موقع دواء.مصر Dawaaegypt.com، منتجات أصلية 100% بالضمان."
+    },
+    {
+     "url": "/uploads/s077.jpg",
+     "label": "اوكسى منعم ومعطر اقمشه نسيم الشرق 1لتر"
+    },
+    {
+     "url": "/uploads/s078.jpg",
+     "label": "اوكسى منعم ومعطر اقمشه نسيم الشرق 2لتر"
+    },
+    {
+     "url": "/uploads/s079.jpg",
+     "label": "اوكسي منعم اقمشه 1لتر"
+    }
+   ],
+   "variants": [
+    {
+     "label": "2 لتر",
+     "image": "",
+     "price": 100,
+     "label_en": "2 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الكلمة مش واضحة (مطهر مفصل) | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Ox Awksy Fabric Softener"
+  },
+  {
+   "src_id": 24,
+   "category": "المنظفات",
+   "sub": "سائل غسيل الأطباق",
+   "name": "أوكس مواعين",
+   "brand": "أوكس",
+   "images": [
+    {
+     "url": "/uploads/s080.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s081.jpg",
+     "label": "Alkhan Mart. اوكسي سائل تنظيف الأطباق برائحة الليمون الأخضر- 1 لتر"
+    },
+    {
+     "url": "/uploads/s082.jpg",
+     "label": "اوكسى سائل ليمون يوسفي 1 كيلو"
+    },
+    {
+     "url": "/uploads/s083.jpg",
+     "label": "اوكسى صابون سائل ليمون اخضر 1لتر"
+    },
+    {
+     "url": "/uploads/s084.jpg",
+     "label": "اوكسي سائل اطباق تفاح 1لتر"
+    },
+    {
+     "url": "/uploads/s085.jpg",
+     "label": "اوكسي سائل مواعين اخضر 2.5لتر"
+    }
+   ],
+   "variants": [
+    {
+     "label": "600 من كل نوع اصفر واخضر مل",
+     "image": "",
+     "price": 45,
+     "label_en": "600 each type Asfr Wakhdr Ml"
+    },
+    {
+     "label": "1 لتر",
+     "image": "",
+     "price": 45,
+     "label_en": "1 L"
+    },
+    {
+     "label": "2.5 لتر",
+     "image": "",
+     "price": 90,
+     "label_en": "2.5 L"
+    },
+    {
+     "label": "4 لتر",
+     "image": "",
+     "price": 125,
+     "label_en": "4 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Ox Dish Liquid"
+  },
+  {
+   "src_id": 25,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "باهي مسحوق",
+   "brand": "باهي",
+   "images": [
+    {
+     "url": "/uploads/s086.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s087.jpg",
+     "label": "باهي مسحوق اتوماتيك نسيم الزهور 4كجم +500جم"
+    },
+    {
+     "url": "/uploads/s088.jpg",
+     "label": "باهي مسحوق غسيل اتوماتيك 9 كجم"
+    },
+    {
+     "url": "/uploads/s089.jpg",
+     "label": "باهي مسحوق غسيل برائحة نسيم اللافندر 2.5 كجم + 300 جم | المنسي ماركت أبنوب"
+    }
+   ],
+   "variants": [
+    {
+     "label": "5ج",
+     "image": "",
+     "price": 250,
+     "label_en": "5 g"
+    },
+    {
+     "label": "10ج",
+     "image": "",
+     "price": 420,
+     "label_en": "10 g"
+    },
+    {
+     "label": "15ج",
+     "image": "",
+     "price": 570,
+     "label_en": "15 g"
+    },
+    {
+     "label": "20ج",
+     "image": "",
+     "price": 710,
+     "label_en": "20 g"
+    },
+    {
+     "label": "نصف كيلو",
+     "image": "",
+     "price": 75,
+     "label_en": "Half kg"
+    },
+    {
+     "label": "1 كجم",
+     "image": "",
+     "price": 75,
+     "label_en": "1 kg"
+    },
+    {
+     "label": "2 كجم",
+     "image": "",
+     "price": 125,
+     "label_en": "2 kg"
+    },
+    {
+     "label": "2.5 كجم",
+     "image": "",
+     "price": 150,
+     "label_en": "2.5 kg"
+    },
+    {
+     "label": "4.5 كجم",
+     "image": "",
+     "price": 230,
+     "label_en": "4.5 kg"
+    },
+    {
+     "label": "9 كجم",
+     "image": "",
+     "price": 390,
+     "label_en": "9 kg"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الأرقام الأولى مش واضحة | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Bahy Powder"
+  },
+  {
+   "src_id": 26,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "باهي جل",
+   "brand": "باهي",
+   "images": [],
+   "variants": [
+    {
+     "label": "1 لتر",
+     "image": "",
+     "price": 75,
+     "label_en": "1 L"
+    },
+    {
+     "label": "3 لتر",
+     "image": "",
+     "price": 170,
+     "label_en": "3 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Bahy Gel"
+  },
+  {
+   "src_id": 27,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "برسيل مسحوق",
+   "brand": "برسيل",
+   "images": [
+    {
+     "url": "/uploads/s090.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s091.jpg",
+     "label": "برسيل جل أوتوماتيك 2.5 كيلو برائحة اللافندر"
+    },
+    {
+     "url": "/uploads/s092.jpg",
+     "label": "برسيل جل ملابس بيضاء تحميل علوي 3+1 لتر | النهدى"
+    },
+    {
+     "url": "/uploads/s093.jpg",
+     "label": "برسيل سائل غسيل ملابس باور جل ورد - 3 لتر"
+    },
+    {
+     "url": "/uploads/s094.jpg",
+     "label": "برسيل مسحوق روز 4كجم"
+    },
+    {
+     "url": "/uploads/s095.jpg",
+     "label": "برسيل مسحوق غسيل اوتوماتيك برائحة اللافندر - سعر ومواصفات في مصر | تسعيرة"
+    },
+    {
+     "url": "/uploads/s096.jpg",
+     "label": "برسيل مسحوق للغسيل اليدوى 2 كجم"
+    },
+    {
+     "url": "/uploads/s097.jpg",
+     "label": "برسيل مسحوق يدوى 1500جم"
+    },
+    {
+     "url": "/uploads/s098.jpg",
+     "label": "برسيل يدوى لافندر 2كجم"
+    },
+    {
+     "url": "/uploads/s099.jpg",
+     "label": "مسحوق برسيل تنظيف عميق للغسالات الاوتوماتيك، برائحة اللافندر، 2.5 كيلوجرام الغزاوي"
+    }
+   ],
+   "variants": [
+    {
+     "label": "2 كجم",
+     "image": "",
+     "price": 125,
+     "label_en": "2 kg"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Persil Powder"
+  },
+  {
+   "src_id": 28,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "برسيل أوتوماتيك",
+   "brand": "برسيل",
+   "images": [],
+   "variants": [
+    {
+     "label": "8 كجم",
+     "image": "",
+     "price": 355,
+     "label_en": "8 kg"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Persil Automatic"
+  },
+  {
+   "src_id": 29,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "برسيل جل",
+   "brand": "برسيل",
+   "images": [
+    {
+     "url": "/uploads/s100.jpg",
+     "label": "2.65 لتر لافندر"
+    },
+    {
+     "url": "/uploads/s101.jpg",
+     "label": "2.65لتر باور جل"
+    },
+    {
+     "url": "/uploads/s102.jpg",
+     "label": "بلاك 2.5 لتر"
+    },
+    {
+     "url": "/uploads/s103.jpg",
+     "label": "بلاك 3 لتر"
+    }
+   ],
+   "variants": [
+    {
+     "label": "2.65 لتر لافندر",
+     "image": "/uploads/s100.jpg",
+     "price": 155,
+     "label_en": "2.65 L Lavender"
+    },
+    {
+     "label": "2.65لتر باور جل",
+     "image": "/uploads/s101.jpg",
+     "price": 155,
+     "label_en": "2.65 L Power Gel"
+    },
+    {
+     "label": "بلاك 2.5 لتر",
+     "image": "/uploads/s102.jpg",
+     "price": 150,
+     "label_en": "Black 2.5 L"
+    },
+    {
+     "label": "بلاك 3 لتر",
+     "image": "/uploads/s103.jpg",
+     "price": 170,
+     "label_en": "Black 3 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الأحجام والترتيب مش واضحين",
+   "name_en": "Persil Gel"
+  },
+  {
+   "src_id": 30,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "أريل مسحوق",
+   "brand": "أريل",
+   "images": [
+    {
+     "url": "/uploads/s104.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s105.jpg",
+     "label": "Ariel Laundry Detergent Powder Lavender Scent Front & Top Load 2.5 Kg"
+    }
+   ],
+   "variants": [
+    {
+     "label": "2 كجم",
+     "image": "",
+     "price": 125,
+     "label_en": "2 kg"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Ariel Powder"
+  },
+  {
+   "src_id": 31,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "أريل أوتوماتيك",
+   "brand": "أريل",
+   "images": [
+    {
+     "url": "/uploads/s106.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s107.jpg",
+     "label": "Ariel Automatic Lavender 9 Kg"
+    },
+    {
+     "url": "/uploads/s108.jpg",
+     "label": "Ariel Automatic Washing Powder, Jasmine Scent, 10 kg Elghazawy Shop"
+    },
+    {
+     "url": "/uploads/s109.jpg",
+     "label": "Ariel automatic washing powder, Downy scent, 9 kg Elghazawy Shop"
+    }
+   ],
+   "variants": [
+    {
+     "label": "كجم",
+     "image": "",
+     "price": 75,
+     "label_en": "Kgm"
+    },
+    {
+     "label": "9 كجم",
+     "image": "",
+     "price": 390,
+     "label_en": "9 kg"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Ariel Automatic"
+  },
+  {
+   "src_id": 32,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "أريل جل",
+   "brand": "أريل",
+   "images": [
+    {
+     "url": "/uploads/s110.jpg",
+     "label": "2.35 لتر داوني تاتش"
+    },
+    {
+     "url": "/uploads/s111.jpg",
+     "label": "2.35 لتر لافندر"
+    },
+    {
+     "url": "/uploads/s112.jpg",
+     "label": "3 لتر لافندر"
+    }
+   ],
+   "variants": [
+    {
+     "label": "2.35 لتر داوني تاتش",
+     "image": "/uploads/s110.jpg",
+     "price": 140,
+     "label_en": "2.35 L Downy Touch"
+    },
+    {
+     "label": "2.35 لتر لافندر",
+     "image": "/uploads/s111.jpg",
+     "price": 140,
+     "label_en": "2.35 L Lavender"
+    },
+    {
+     "label": "3 لتر لافندر",
+     "image": "/uploads/s112.jpg",
+     "price": 170,
+     "label_en": "3 L Lavender"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الرقم الأخير مش واضح",
+   "name_en": "Ariel Gel"
+  },
+  {
+   "src_id": 33,
+   "category": "المنظفات",
+   "sub": "سائل غسيل الأطباق",
+   "name": "فيبا مواعين",
+   "brand": "فيبا",
+   "images": [
+    {
+     "url": "/uploads/s113.jpg",
+     "label": "4لتر"
+    },
+    {
+     "url": "/uploads/s114.jpg",
+     "label": "بلاص اورجينال 3لتر"
+    },
+    {
+     "url": "/uploads/s115.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s116.jpg",
+     "label": "فيبا سائل تنظيف أطباق متعدد الاغراض، رائحة ليمون اخضر، 2 كيلو الغزاوي"
+    },
+    {
+     "url": "/uploads/s117.jpg",
+     "label": "فيبا سائل مواعين 2لتر خصم"
+    },
+    {
+     "url": "/uploads/s118.jpg",
+     "label": "فيبا سائل مواعين 4.6 لتر"
+    },
+    {
+     "url": "/uploads/s119.jpg",
+     "label": "فيبا سائل مواعين 4لتر خصم 10%"
+    }
+   ],
+   "variants": [
+    {
+     "label": "4لتر",
+     "image": "/uploads/s113.jpg",
+     "price": 125,
+     "label_en": "4 L"
+    },
+    {
+     "label": "بلاص اورجينال 3لتر",
+     "image": "/uploads/s114.jpg",
+     "price": 105,
+     "label_en": "Jug Original 3 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "اسم البراند مش واضح",
+   "name_en": "Feba Dish Liquid"
+  },
+  {
+   "src_id": 34,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "فيبا 3كجم بلسم / أوكسجين / مضاد بكتيريا",
+   "brand": "فيبا",
+   "images": [],
+   "variants": [
+    {
+     "label": "3 كجم",
+     "image": "",
+     "price": 170,
+     "label_en": "3 kg"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "ثلاثة أسطر تحت فيبا، مش عارف هي منتجات تانية | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Feba 3 kg Balsam / Oxygen / Antibacterial"
+  },
+  {
+   "src_id": 35,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "ليندو مسحوق",
+   "brand": "ليندو",
+   "images": [
+    {
+     "url": "/uploads/s120.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s121.jpg",
+     "label": "بروليندو مسحوق اتوماتيك لافندر2.5كجم"
+    },
+    {
+     "url": "/uploads/s122.jpg",
+     "label": "كيس مسحوق غسيل ليندو برو ، 200 جرام ، برائحة اللافندر الغزاوي"
+    },
+    {
+     "url": "/uploads/s123.jpg",
+     "label": "كيس مسحوق غسيل ليندو برو ، 2000 جرام ، برائحة اللافندر الغزاوي"
+    },
+    {
+     "url": "/uploads/s124.jpg",
+     "label": "كيس مسحوق ليندو برو 1500 جرام ( لافندر ) الغزاوي"
+    },
+    {
+     "url": "/uploads/s125.jpg",
+     "label": "ليندو مسحوق عادي لافندر 2 كجم"
+    },
+    {
+     "url": "/uploads/s126.jpg",
+     "label": "مسحوق غسيل ليندو برو 400 جرام ، للغسالات العادية و الفوق اتوماتيك ، برائحة اللافندر الغزاوي"
+    },
+    {
+     "url": "/uploads/s127.jpg",
+     "label": "مسحوق غسيل ليندو برو 8 كجم ، للغسالات الاتوماتيك والفوق اوتوماتيك ، برائحة اللافندر الغزاوي"
+    },
+    {
+     "url": "/uploads/s128.jpg",
+     "label": "مسحوق غسيل ليندو برو ، 2500 جرام ، للغسالات الاتوماتيك والفوق اوتوماتيك ، برائحة اللافندر الغزاوي"
+    }
+   ],
+   "variants": [
+    {
+     "label": "2 كجم",
+     "image": "",
+     "price": 125,
+     "label_en": "2 kg"
+    },
+    {
+     "label": "2.5 كجم",
+     "image": "",
+     "price": 150,
+     "label_en": "2.5 kg"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Lindo Powder"
+  },
+  {
+   "src_id": 36,
+   "category": "المنظفات",
+   "sub": "سائل غسيل الأطباق",
+   "name": "ليندو مواعين",
+   "brand": "ليندو",
+   "images": [
+    {
+     "url": "/uploads/s129.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "2.5 كجم",
+     "image": "",
+     "price": 90,
+     "label_en": "2.5 kg"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Lindo Dish Liquid"
+  },
+  {
+   "src_id": 37,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "ليندو جل",
+   "brand": "ليندو",
+   "images": [
+    {
+     "url": "/uploads/s130.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s131.jpg",
+     "label": "Lindo Dishwashing Liquid - 2.5 kg"
+    },
+    {
+     "url": "/uploads/s132.jpg",
+     "label": "Lindo Gel Low-Foam 2.65"
+    },
+    {
+     "url": "/uploads/s133.jpg",
+     "label": "جل غسيل ليندو برو للملابس السوداء ، 90 جرام الغزاوي"
+    }
+   ],
+   "variants": [
+    {
+     "label": "2.5 كجم",
+     "image": "",
+     "price": 150,
+     "label_en": "2.5 kg"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Lindo Gel"
+  },
+  {
+   "src_id": 38,
+   "category": "المنظفات",
+   "sub": "أقراص وكبسولات غسالة",
+   "name": "فينش أقراص غسالة أطباق",
+   "brand": "فينش",
+   "images": [],
+   "variants": [
+    {
+     "label": "45 قرص",
+     "image": "",
+     "price": 180,
+     "label_en": "45 tablets"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Finish Dishwasher Tablets"
+  },
+  {
+   "src_id": 39,
+   "category": "المنظفات",
+   "sub": "أقراص وكبسولات غسالة",
+   "name": "سباركس أقراص غسالة أطباق",
+   "brand": "سباركس",
+   "images": [
+    {
+     "url": "/uploads/s134.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s135.jpg",
+     "label": "سباركس كبسولات دايموند بلس 30 ق"
+    },
+    {
+     "url": "/uploads/s136.jpg",
+     "label": "سباركس كبسولات دايموند بلس50 ق"
+    }
+   ],
+   "variants": [
+    {
+     "label": "30 قرص",
+     "image": "",
+     "price": 120,
+     "label_en": "30 tablets"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "اسم البراند مش واضح | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Sparks Dishwasher Tablets"
+  },
+  {
+   "src_id": 40,
+   "category": "المنظفات",
+   "sub": "ملمعات الخشب",
+   "name": "بليدج ملمع خشب",
+   "brand": "بليدج",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 55,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Pledge Wood Polish"
+  },
+  {
+   "src_id": 41,
+   "category": "المنظفات",
+   "sub": "ملمعات الخشب",
+   "name": "مورال ملمع خشب",
+   "brand": "مورال",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 55,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Moral Wood Polish"
+  },
+  {
+   "src_id": 42,
+   "category": "المنظفات",
+   "sub": "ملمعات الخشب",
+   "name": "فريدا ملمع خشب",
+   "brand": "فريدا",
+   "images": [
+    {
+     "url": "/uploads/s137.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s138.jpg",
+     "label": "فريدا ملمع اخشاب — زهوة"
+    },
+    {
+     "url": "/uploads/s139.jpg",
+     "label": "فريدا منظف و ملمع خشب 550 مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 55,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Frida Wood Polish"
+  },
+  {
+   "src_id": 43,
+   "category": "المنظفات",
+   "sub": "ملمعات الخشب",
+   "name": "فريندز ملمع خشب",
+   "brand": "فريندز",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 55,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Friends Wood Polish"
+  },
+  {
+   "src_id": 44,
+   "category": "المنظفات",
+   "sub": "منظفات الزجاج",
+   "name": "جلا ملمع زجاج",
+   "brand": "جلا",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 40,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله. الاسم مش واضح",
+   "name_en": "Gala Glass Cleaner"
+  },
+  {
+   "src_id": 45,
+   "category": "المنظفات",
+   "sub": "منظفات الزجاج",
+   "name": "فريندز ملمع زجاج",
+   "brand": "فريندز",
+   "images": [
+    {
+     "url": "/uploads/s140.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s141.jpg",
+     "label": "فريدا ملمع زجاج 550مل"
+    },
+    {
+     "url": "/uploads/s142.jpg",
+     "label": "فريدا منظف زجاج 550 مل + غيار هدية"
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 40,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Friends Glass Cleaner"
+  },
+  {
+   "src_id": 46,
+   "category": "المنظفات",
+   "sub": "منظفات الزجاج",
+   "name": "فريدا ملمع زجاج",
+   "brand": "فريدا",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 40,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Frida Glass Cleaner"
+  },
+  {
+   "src_id": 47,
+   "category": "المنظفات",
+   "sub": "منظفات الأرضيات",
+   "name": "منظف أرضيات فريندز",
+   "brand": "فريندز",
+   "images": [
+    {
+     "url": "/uploads/s143.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s144.jpg",
+     "label": "Barwyshop - منظف و معطر لجميع الاسطح و الارضيات 480 ملى فريدا frida صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s145.jpg",
+     "label": "فريدا فلور مطهر ومنظف ارضيات، برائحة اللافندر، 2 لتر الغزاوي"
+    },
+    {
+     "url": "/uploads/s146.jpg",
+     "label": "معطر فريدال، لجميع الاسطح، برائحه العود، 1 كيلو الغزاوي"
+    },
+    {
+     "url": "/uploads/s147.jpg",
+     "label": "منظف ومعطر فريدا، لجميع الاسطح، برائحه المشمش، 480 مل الغزاوي"
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 45,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "مش واضح (أرضيات) | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Floor Cleaner Friends"
+  },
+  {
+   "src_id": 48,
+   "category": "المنظفات",
+   "sub": "منظفات الأرضيات",
+   "name": "روزيرا أبيض / أزرق",
+   "brand": "روزيرا",
+   "images": [
+    {
+     "url": "/uploads/s148.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s149.jpg",
+     "label": "Barwyshop - معطر جو و أرضيات متعدد الأستخدام تركيز 20 سعة 1000 مل 1 قطعة ألوان متعددة روزيرا ROSERAIE صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s150.jpg",
+     "label": "Barwyshop - معطر جو و أرضيات متعدد الأستخدام تركيز 30 سعة 1000 مل 1 قطعة ألوان متعددة روزيرا ROSERAIE صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s151.jpg",
+     "label": "Barwyshop - معطر جو و أرضيات متعدد الأستخدام تركيز 50 سعة 1000 مل 1 قطعة ألوان متعددة روزيرا ROSERAIE صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s152.jpg",
+     "label": "Barwyshop - معطر جو و أرضيات متعدد الأستخدام تركيز 50 سعة 250 مل روزيرا ROSERAIE صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s153.jpg",
+     "label": "روزيرا معطر متعدد الاستخدام رائحة عود 1لتر 30"
+    },
+    {
+     "url": "/uploads/s154.jpg",
+     "label": "معطر متعدد الاستخدام من روزيرا تركيز50 برائحة العود 1000 مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 45,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Rosera White / Blue"
+  },
+  {
+   "src_id": 49,
+   "category": "المنظفات",
+   "sub": "منظفات الأرضيات",
+   "name": "منظف أرضيات فريدا",
+   "brand": "فريدا",
+   "images": [
+    {
+     "url": "/uploads/s155.jpg",
+     "label": "فريدا فلور 4 لتر بروائح متعددة"
+    },
+    {
+     "url": "/uploads/s156.jpg",
+     "label": "فريدا فلور منظف ومطهر زهور 4 لتر"
+    },
+    {
+     "url": "/uploads/s157.jpg",
+     "label": "فريدا معطر و منظف برائحة الفل - 480 مل"
+    },
+    {
+     "url": "/uploads/s158.jpg",
+     "label": "منظف ومعطر فريدال ، 1 لتر ، برائحة الفل ، لجميع الاسطح الغزاوي"
+    }
+   ],
+   "variants": [
+    {
+     "label": "2 لتر",
+     "image": "",
+     "price": 75,
+     "label_en": "2 L"
+    },
+    {
+     "label": "4 لتر",
+     "image": "",
+     "price": 125,
+     "label_en": "4 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Floor Cleaner Frida"
+  },
+  {
+   "src_id": 50,
+   "category": "المنظفات",
+   "sub": "منظفات الأرضيات",
+   "name": "فريدال",
+   "brand": "فريدال",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 45,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Fridal"
+  },
+  {
+   "src_id": 51,
+   "category": "المنظفات",
+   "sub": "منظفات الأرضيات",
+   "name": "جيزال",
+   "brand": "جيزال",
+   "images": [
+    {
+     "url": "/uploads/s159.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s160.jpg",
+     "label": "جنرال منظف ومطهر ارضيات برائحة الياسمين – 730 مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "3 لتر",
+     "image": "",
+     "price": 105,
+     "label_en": "3 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Gizal"
+  },
+  {
+   "src_id": 52,
+   "category": "المنظفات",
+   "sub": "منظفات الأرضيات",
+   "name": "بركيس",
+   "brand": "بركيس",
+   "images": [],
+   "variants": [
+    {
+     "label": "3 لتر",
+     "image": "",
+     "price": 105,
+     "label_en": "3 L"
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Barkis"
+  },
+  {
+   "src_id": 53,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "فلاش كيمو فلاش - شاهين",
+   "brand": "فلاش",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 45,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Flash Kimo Flash - Shaheen"
+  },
+  {
+   "src_id": 54,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "فلاش ليدا",
+   "brand": "فلاش",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 45,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Flash Leda"
+  },
+  {
+   "src_id": 55,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "فلاش أمريكي",
+   "brand": "فلاش",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 45,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Flash American"
+  },
+  {
+   "src_id": 56,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "سبيد فلاش",
+   "brand": "سبيد",
+   "images": [
+    {
+     "url": "/uploads/s161.jpg",
+     "label": "باور بلص"
+    }
+   ],
+   "variants": [
+    {
+     "label": "باور بلص",
+     "image": "/uploads/s161.jpg",
+     "price": 45,
+     "label_en": "Power Plus"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Speed Flash"
+  },
+  {
+   "src_id": 57,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "فلاش الهرم",
+   "brand": "فلاش",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 45,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Flash El Haram"
+  },
+  {
+   "src_id": 58,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "فنيك العاشر",
+   "brand": "فنيك",
+   "images": [
+    {
+     "url": "/uploads/s162.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s163.jpg",
+     "label": "Barwyshop - فنيك مركز ألعاشر 4 كجم 1 قطعة ألوان متعددة كيمكا صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s164.jpg",
+     "label": "Barwyshop - فنيك مركز العاشر 350 مل 1 قطعة ألوان متعددة كيمكا صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s165.jpg",
+     "label": "العاشر فنيك 350مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 45,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الكلمة الثانية مش واضحة | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Phenyl Al Ashir"
+  },
+  {
+   "src_id": 59,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "هاربك منظف حمامات",
+   "brand": "هاربك",
+   "images": [
+    {
+     "url": "/uploads/s166.jpg",
+     "label": "بالصنوبر 450مل"
+    },
+    {
+     "url": "/uploads/s167.jpg",
+     "label": "بالليمون 700 مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "بالصنوبر 450مل",
+     "image": "/uploads/s166.jpg",
+     "price": 25,
+     "label_en": "Pine 450 ml"
+    },
+    {
+     "label": "بالليمون 700 مل",
+     "image": "/uploads/s167.jpg",
+     "price": 35,
+     "label_en": "Lemon 700 ml"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Harpic Toilet Cleaner"
+  },
+  {
+   "src_id": 60,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "رامبو",
+   "brand": "رامبو",
+   "images": [
+    {
+     "url": "/uploads/s168.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s169.jpg",
+     "label": "Barwyshop - مطهر حمام رامبو الأصلى 700 جم 1 قطعة ألوان متعددة الهلال والنجمة EL Helal & Silver Star Egypt صنع فى مصر"
+    }
+   ],
+   "variants": [
+    {
+     "label": "كبير",
+     "image": "",
+     "price": 45,
+     "label_en": "Large"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Rambo"
+  },
+  {
+   "src_id": 61,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "بركيس",
+   "brand": "بركيس",
+   "images": [],
+   "variants": [
+    {
+     "label": "وسط",
+     "image": "",
+     "price": 45,
+     "label_en": "Medium"
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Barkis"
+  },
+  {
+   "src_id": 62,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "لاستر حمامات",
+   "brand": "لاستر",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 45,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله. ممكن يكون عنوان قسم",
+   "name_en": "Luster Bathroom"
+  },
+  {
+   "src_id": 63,
+   "category": "المنظفات",
+   "sub": "مبيدات وطاردات حشرات",
+   "name": "راجوبه / ريد حشرات طائرة",
+   "brand": "راجوبه / ريد",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 60,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله. اسم البراند مش واضح",
+   "name_en": "Ragobah / Raid Flying Insect Killer"
+  },
+  {
+   "src_id": 64,
+   "category": "المنظفات",
+   "sub": "مبيدات وطاردات حشرات",
+   "name": "راجوبه / ريد حشرات زاحفة",
+   "brand": "راجوبه / ريد",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 60,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Ragobah / Raid Crawling Insect Killer"
+  },
+  {
+   "src_id": 65,
+   "category": "المنظفات",
+   "sub": "مبيدات وطاردات حشرات",
+   "name": "بيرسول حشرات طائرة",
+   "brand": "بيرسول",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 60,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Persol Flying Insect Killer"
+  },
+  {
+   "src_id": 66,
+   "category": "المنظفات",
+   "sub": "مبيدات وطاردات حشرات",
+   "name": "ريد حشرات طائرة (براحة)",
+   "brand": "ريد",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 60,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله. السطر مش واضح",
+   "name_en": "Raid Flying Insect Killer ( Barahah )"
+  },
+  {
+   "src_id": 67,
+   "category": "المنظفات",
+   "sub": "مبيدات وطاردات حشرات",
+   "name": "لاستر حشرات طائرة",
+   "brand": "لاستر",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 60,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Luster Flying Insect Killer"
+  },
+  {
+   "src_id": 68,
+   "category": "المنظفات",
+   "sub": "مبيدات وطاردات حشرات",
+   "name": "لاستر حشرات زاحفة",
+   "brand": "لاستر",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 60,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Luster Crawling Insect Killer"
+  },
+  {
+   "src_id": 69,
+   "category": "المنظفات",
+   "sub": "سجاد وغسيل",
+   "name": "لاستر شامبو سجاد",
+   "brand": "لاستر",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 80,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Luster Carpet Shampoo"
+  },
+  {
+   "src_id": 70,
+   "category": "المنظفات",
+   "sub": "كلور ومزيلات بقع",
+   "name": "لاستر مبيض مسحوق",
+   "brand": "لاستر",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 40,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Luster Bleach Powder"
+  },
+  {
+   "src_id": 71,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "لاستر مسحوق أوتوماتيك",
+   "brand": "لاستر",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 75,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Luster Powder Automatic"
+  },
+  {
+   "src_id": 72,
+   "category": "المنظفات",
+   "sub": "مطهرات ومعطرات",
+   "name": "فريدا معطر جو",
+   "brand": "فريدا",
+   "images": [
+    {
+     "url": "/uploads/s170.jpg",
+     "label": "Barwyshop - بخاخ معطر جو 460 ملى 1 قطعة ألوان متعددة فريدا frida صنع في مصر"
+    },
+    {
+     "url": "/uploads/s171.jpg",
+     "label": "فريدا معطر جو ايرماتيك الماسه 250مل"
+    },
+    {
+     "url": "/uploads/s172.jpg",
+     "label": "فريدا معطر جو ايرماتيك اناقه 250مل"
+    },
+    {
+     "url": "/uploads/s173.jpg",
+     "label": "فريدا معطر جو ايرماتيك عطور عربيه 250مل"
+    },
+    {
+     "url": "/uploads/s174.jpg",
+     "label": "فريدا معطر غيار ايرماتيك مروج 250 مل"
+    },
+    {
+     "url": "/uploads/s175.jpg",
+     "label": "معطر جو بخاخ من فريدا 460 مل - مروج"
+    },
+    {
+     "url": "/uploads/s176.jpg",
+     "label": "معطر جو فريدا 460مل زنبق - TUBEROSE - حلا زاوية للعطارة"
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 55,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Frida Air Freshener"
+  },
+  {
+   "src_id": 73,
+   "category": "المنظفات",
+   "sub": "مطهرات ومعطرات",
+   "name": "جولدن إير معطر جو",
+   "brand": "جولدن إير",
+   "images": [
+    {
+     "url": "/uploads/s177.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s178.jpg",
+     "label": "Barwyshop - معطر جو بخاخ جولدن إير 460 مل1 قطعة ألوان متعددة روزيرا ROSERAIE صنع فى مصر"
+    },
+    {
+     "url": "/uploads/s179.jpg",
+     "label": "جولدن اير معطر جو جوز هند 460مل"
+    },
+    {
+     "url": "/uploads/s180.jpg",
+     "label": "جولدن اير معطر جو عود 460مل"
+    },
+    {
+     "url": "/uploads/s181.jpg",
+     "label": "معطر جو جولدن اير بخاخ برائحة عود 460 مل"
+    },
+    {
+     "url": "/uploads/s182.jpg",
+     "label": "معطر جو جولدن اير بخاخ برائحة هنا 460 مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 55,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Golden Air Air Freshener"
+  },
+  {
+   "src_id": 74,
+   "category": "المنظفات",
+   "sub": "مطهرات ومعطرات",
+   "name": "بشارة معطر جو",
+   "brand": "بشارة",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 55,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Bishara Air Freshener"
+  },
+  {
+   "src_id": 75,
+   "category": "المنظفات",
+   "sub": "مطهرات ومعطرات",
+   "name": "جليد معطر جو",
+   "brand": "جليد",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 55,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Jalid Air Freshener"
+  },
+  {
+   "src_id": 76,
+   "category": "المنظفات",
+   "sub": "مطهرات ومعطرات",
+   "name": "أوزيرا معطر جو",
+   "brand": "أوزيرا",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 55,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Ozira Air Freshener"
+  },
+  {
+   "src_id": 77,
+   "category": "المنظفات",
+   "sub": "مطهرات ومعطرات",
+   "name": "مورد معطر جو",
+   "brand": "مورد",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 55,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Mored Air Freshener"
+  },
+  {
+   "src_id": 78,
+   "category": "المنظفات",
+   "sub": "بخور وطاردات ناموس",
+   "name": "مسك الأمير بخور / أعواد",
+   "brand": "مسك الأمير",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 35,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Musk El Amir Incense / Sticks"
+  },
+  {
+   "src_id": 79,
+   "category": "المنظفات",
+   "sub": "بخور وطاردات ناموس",
+   "name": "أنواع أعواد بخور",
+   "brand": "",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 35,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله. السطر مش واضح",
+   "name_en": "Anwaa Sticks Incense"
+  },
+  {
+   "src_id": 80,
+   "category": "المنظفات",
+   "sub": "بخور وطاردات ناموس",
+   "name": "ناموس أصفر",
+   "brand": "",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 35,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Mosquito Yellow"
+  },
+  {
+   "src_id": 81,
+   "category": "المنظفات",
+   "sub": "بخور وطاردات ناموس",
+   "name": "أعواد مدور",
+   "brand": "",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 35,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Sticks Round"
+  },
+  {
+   "src_id": 82,
+   "category": "المنظفات",
+   "sub": "بخور وطاردات ناموس",
+   "name": "باربار جهاز ناموس",
+   "brand": "باربار",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 35,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Barbar Device Mosquito"
+  },
+  {
+   "src_id": 83,
+   "category": "المنظفات",
+   "sub": "بخور وطاردات ناموس",
+   "name": "باربار غيار",
+   "brand": "باربار",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 35,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Barbar Refill"
+  },
+  {
+   "src_id": 84,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "دوش",
+   "brand": "",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Dush"
+  },
+  {
+   "src_id": 85,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "فاكس",
+   "brand": "فاكس",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Fax"
+  },
+  {
+   "src_id": 86,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "أوزي",
+   "brand": "أوزي",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Ozy"
+  },
+  {
+   "src_id": 87,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "سفانا",
+   "brand": "سفانا",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Safana"
+  },
+  {
+   "src_id": 88,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "جو إماراتي",
+   "brand": "جو",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Emirati Air"
+  },
+  {
+   "src_id": 89,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "أنجلس ليدز",
+   "brand": "أنجلس ليدز",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله. الاسم مش واضح",
+   "name_en": "Angels Leads"
+  },
+  {
+   "src_id": 90,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "رويال ليندر",
+   "brand": "رويال ليندر",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Royal Lender"
+  },
+  {
+   "src_id": 91,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "ديفولي",
+   "brand": "ديفولي",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Divoli"
+  },
+  {
+   "src_id": 92,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "جوي",
+   "brand": "جوي",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Joy"
+  },
+  {
+   "src_id": 93,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "أبيض",
+   "brand": "",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "White"
+  },
+  {
+   "src_id": 94,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "دكتور كلين",
+   "brand": "دكتور كلين",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Dr. Clean"
+  },
+  {
+   "src_id": 95,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "لايف بوي",
+   "brand": "لايف بوي",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Lifebuoy"
+  },
+  {
+   "src_id": 96,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "ديتول",
+   "brand": "ديتول",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Dettol"
+  },
+  {
+   "src_id": 97,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "دوف",
+   "brand": "دوف",
+   "images": [
+    {
+     "url": "/uploads/s183.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s184.jpg",
+     "label": "دوف صابون 90جم لافندر موف"
+    },
+    {
+     "url": "/uploads/s185.jpg",
+     "label": "دوف صابون 90مل رمان"
+    },
+    {
+     "url": "/uploads/s186.jpg",
+     "label": "دوف صابون بزيت اللافندر والبابونج 100 جم"
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Dove"
+  },
+  {
+   "src_id": 98,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "دور وجلسرين",
+   "brand": "دور وجلسرين",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Dor & Glycerin"
+  },
+  {
+   "src_id": 99,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "دور وكوباية",
+   "brand": "دور وكوباية",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Dor & Cup"
+  },
+  {
+   "src_id": 100,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "شمس",
+   "brand": "شمس",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Shams"
+  },
+  {
+   "src_id": 101,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "نابلسي",
+   "brand": "نابلسي",
+   "images": [
+    {
+     "url": "/uploads/s187.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s188.jpg",
+     "label": "صابون نابلسي بزيت الزيتون والغار - بسعر الجملة من شركة عزيز"
+    },
+    {
+     "url": "/uploads/s189.jpg",
+     "label": "صابون نابلسي شاهين"
+    },
+    {
+     "url": "/uploads/s190.jpg",
+     "label": "صابون نابلسي شاهين"
+    },
+    {
+     "url": "/uploads/s191.jpg",
+     "label": "صابونة نابلسي شاهين صابون زيتوني بزيت الزيتون، 120 جم الغزاوي"
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Nabulsi"
+  },
+  {
+   "src_id": 102,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "حسبي ملك",
+   "brand": "حسبي ملك",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله. فيه ختم فوق الكلمة",
+   "name_en": "Hasby Malak"
+  },
+  {
+   "src_id": 103,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "كب كيك",
+   "brand": "كب كيك",
+   "images": [],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Cupcake"
+  },
+  {
+   "src_id": 104,
+   "category": "المنظفات",
+   "sub": "صابون قطع",
+   "name": "فريدا غيار جهاز",
+   "brand": "فريدا",
+   "images": [
+    {
+     "url": "/uploads/s192.jpg",
+     "label": ""
+    },
+    {
+     "url": "/uploads/s193.jpg",
+     "label": "فريدا معطر جو - العود - 460 مللي"
+    },
+    {
+     "url": "/uploads/s194.jpg",
+     "label": "فريدا معطر جو كنزي 460 مل"
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 15,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Frida Refill Device"
+  },
+  {
+   "src_id": 105,
+   "category": "الورقيات",
+   "sub": "مناديل مطبخ",
+   "name": "فاميليا مطبخ",
+   "brand": "فاميليا",
+   "images": [
+    {
+     "url": "/uploads/s195.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "أخضر 6 رول",
+     "image": "",
+     "price": 70,
+     "label_en": "Green 6 rolls"
+    },
+    {
+     "label": "أزرق 8 رول",
+     "image": "",
+     "price": 95,
+     "label_en": "Blue 8 rolls"
+    },
+    {
+     "label": "2 رول",
+     "image": "",
+     "price": 25,
+     "label_en": "2 rolls"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "السطرين الأخيرين مكتوبين بعلامة تكرار، هي نفس المنتج بأحجام تانية | الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Familia Kitchen Paper"
+  },
+  {
+   "src_id": 106,
+   "category": "الورقيات",
+   "sub": "مناديل مطبخ",
+   "name": "زينة مطبخ",
+   "brand": "زينة",
+   "images": [
+    {
+     "url": "/uploads/s196.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "6 رول",
+     "image": "",
+     "price": 70,
+     "label_en": "6 rolls"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Zeina Kitchen Paper"
+  },
+  {
+   "src_id": 107,
+   "category": "الورقيات",
+   "sub": "مناديل مطبخ",
+   "name": "مطبخ",
+   "brand": "",
+   "images": [],
+   "variants": [
+    {
+     "label": "6 رول",
+     "image": "",
+     "price": 70,
+     "label_en": "6 rolls"
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله. اسم البراند مش واضح",
+   "name_en": "Kitchen Paper"
+  },
+  {
+   "src_id": 108,
+   "category": "الورقيات",
+   "sub": "مناديل مطبخ",
+   "name": "فاين مطبخ",
+   "brand": "فاين",
+   "images": [
+    {
+     "url": "/uploads/s197.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "6 رول",
+     "image": "",
+     "price": 70,
+     "label_en": "6 rolls"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Fine Kitchen Paper"
+  },
+  {
+   "src_id": 109,
+   "category": "الورقيات",
+   "sub": "مناديل مطبخ",
+   "name": "بابيا مطبخ",
+   "brand": "بابيا",
+   "images": [
+    {
+     "url": "/uploads/s198.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "6 رول",
+     "image": "",
+     "price": 70,
+     "label_en": "6 rolls"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Babia Kitchen Paper"
+  },
+  {
+   "src_id": 110,
+   "category": "الورقيات",
+   "sub": "مناديل مطبخ",
+   "name": "سنيا مطبخ رول كبير",
+   "brand": "سنيا",
+   "images": [],
+   "variants": [
+    {
+     "label": "رول كبير",
+     "image": "",
+     "price": 70,
+     "label_en": "Large Roll"
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Sunia Kitchen Paper Large Roll"
+  },
+  {
+   "src_id": 111,
+   "category": "الورقيات",
+   "sub": "مناديل مطبخ",
+   "name": "وايت مطبخ",
+   "brand": "وايت",
+   "images": [],
+   "variants": [
+    {
+     "label": "6 رول",
+     "image": "",
+     "price": 70,
+     "label_en": "6 rolls"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "White Kitchen Paper"
+  },
+  {
+   "src_id": 112,
+   "category": "الورقيات",
+   "sub": "مناديل مطبخ",
+   "name": "مطبخ جامبو",
+   "brand": "",
+   "images": [],
+   "variants": [
+    {
+     "label": "رول كبير جامبو",
+     "image": "",
+     "price": 70,
+     "label_en": "Large Roll Jumbo"
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Kitchen Paper Jumbo"
+  },
+  {
+   "src_id": 113,
+   "category": "الورقيات",
+   "sub": "مناديل مطبخ",
+   "name": "وايت مطبخ سحب",
+   "brand": "وايت",
+   "images": [
+    {
+     "url": "/uploads/s199.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 70,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "White Kitchen Paper Pull-out"
+  },
+  {
+   "src_id": 114,
+   "category": "الورقيات",
+   "sub": "مناديل مطبخ",
+   "name": "زينة مطبخ سحب",
+   "brand": "زينة",
+   "images": [
+    {
+     "url": "/uploads/s200.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "",
+     "image": "",
+     "price": 70,
+     "label_en": ""
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Zeina Kitchen Paper Pull-out"
+  },
+  {
+   "src_id": 115,
+   "category": "الورقيات",
+   "sub": "مناديل تواليت",
+   "name": "بابيا تواليت 3 طبقات",
+   "brand": "بابيا",
+   "images": [
+    {
+     "url": "/uploads/s201.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "6 رول",
+     "image": "",
+     "price": 65,
+     "label_en": "6 rolls"
+    },
+    {
+     "label": "12 رول",
+     "image": "",
+     "price": 130,
+     "label_en": "12 rolls"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Babia Toilet Paper 3 Ply"
+  },
+  {
+   "src_id": 116,
+   "category": "الورقيات",
+   "sub": "مناديل تواليت",
+   "name": "بابيا تواليت 4 طبقات",
+   "brand": "بابيا",
+   "images": [
+    {
+     "url": "/uploads/s202.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "6 رول",
+     "image": "",
+     "price": 65,
+     "label_en": "6 rolls"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "الاسم يحتاج تأكيد من الورقة",
+   "name_en": "Babia Toilet Paper 4 Ply"
+  },
+  {
+   "src_id": 117,
+   "category": "الورقيات",
+   "sub": "مناديل تواليت",
+   "name": "فاميليا تواليت",
+   "brand": "فاميليا",
+   "images": [
+    {
+     "url": "/uploads/s203.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "6 رول",
+     "image": "",
+     "price": 65,
+     "label_en": "6 rolls"
+    },
+    {
+     "label": "12 رول",
+     "image": "",
+     "price": 130,
+     "label_en": "12 rolls"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Familia Toilet Paper"
+  },
+  {
+   "src_id": 118,
+   "category": "الورقيات",
+   "sub": "مناديل تواليت",
+   "name": "زينة تواليت",
+   "brand": "زينة",
+   "images": [
+    {
+     "url": "/uploads/s204.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "6 رول",
+     "image": "",
+     "price": 65,
+     "label_en": "6 rolls"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Zeina Toilet Paper"
+  },
+  {
+   "src_id": 119,
+   "category": "الورقيات",
+   "sub": "مناديل تواليت",
+   "name": "فاين تواليت",
+   "brand": "فاين",
+   "images": [
+    {
+     "url": "/uploads/s205.jpg",
+     "label": ""
+    }
+   ],
+   "variants": [
+    {
+     "label": "6 رول",
+     "image": "",
+     "price": 65,
+     "label_en": "6 rolls"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Fine Toilet Paper"
+  },
+  {
+   "src_id": 120,
+   "category": "الورقيات",
+   "sub": "مناديل تواليت",
+   "name": "سانيتا سوفت تواليت",
+   "brand": "سانيتا سوفت",
+   "images": [],
+   "variants": [
+    {
+     "label": "6 رول",
+     "image": "",
+     "price": 65,
+     "label_en": "6 rolls"
+    }
+   ],
+   "hidden": true,
+   "admin_note": "الاسم غير واضح من القايمة المكتوبة. راجعه وأكد الاسم ثم فعّله.",
+   "name_en": "Sanita Soft Toilet Paper"
+  },
+  {
+   "src_id": 1001,
+   "category": "المنظفات",
+   "sub": "مساحيق وغسيل ملابس",
+   "name": "تايد جل",
+   "brand": "",
+   "images": [
+    {
+     "url": "/uploads/s206.jpg",
+     "label": "2.35 لتر لافندر"
+    },
+    {
+     "url": "/uploads/s207.jpg",
+     "label": "3.6 لتر لافندر"
+    },
+    {
+     "url": "/uploads/s208.jpg",
+     "label": "3لتر كلين اند فريش"
+    }
+   ],
+   "variants": [
+    {
+     "label": "2.35 لتر لافندر",
+     "image": "/uploads/s206.jpg",
+     "price": 140,
+     "label_en": "2.35 L Lavender"
+    },
+    {
+     "label": "3.6 لتر لافندر",
+     "image": "/uploads/s207.jpg",
+     "price": 195,
+     "label_en": "3.6 L Lavender"
+    },
+    {
+     "label": "3لتر كلين اند فريش",
+     "image": "/uploads/s208.jpg",
+     "price": 170,
+     "label_en": "3 L Clean & Fresh"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Tide Gel"
+  },
+  {
+   "src_id": 1002,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "بريكس تواليت",
+   "brand": "",
+   "images": [
+    {
+     "url": "/uploads/s209.jpg",
+     "label": "ازرق"
+    },
+    {
+     "url": "/uploads/s210.jpg",
+     "label": "اسود"
+    }
+   ],
+   "variants": [
+    {
+     "label": "ازرق",
+     "image": "/uploads/s209.jpg",
+     "price": 45,
+     "label_en": "Blue"
+    },
+    {
+     "label": "اسود",
+     "image": "/uploads/s210.jpg",
+     "price": 45,
+     "label_en": "Black"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Brix Toilet Paper"
+  },
+  {
+   "src_id": 1003,
+   "category": "المنظفات",
+   "sub": "مزيلات الدهون",
+   "name": "بريكس مزيل دهون",
+   "brand": "",
+   "images": [
+    {
+     "url": "/uploads/s211.jpg",
+     "label": "لتر باللافندر"
+    },
+    {
+     "url": "/uploads/s212.jpg",
+     "label": "لتر بالليمون"
+    }
+   ],
+   "variants": [
+    {
+     "label": "لتر باللافندر",
+     "image": "/uploads/s211.jpg",
+     "price": 50,
+     "label_en": "1 L Lavender"
+    },
+    {
+     "label": "لتر بالليمون",
+     "image": "/uploads/s212.jpg",
+     "price": 50,
+     "label_en": "1 L Lemon"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Brix Degreaser"
+  },
+  {
+   "src_id": 1004,
+   "category": "المنظفات",
+   "sub": "سائل غسيل الأطباق",
+   "name": "بريل مواعين",
+   "brand": "",
+   "images": [
+    {
+     "url": "/uploads/s213.jpg",
+     "label": "لتر ازرق"
+    }
+   ],
+   "variants": [
+    {
+     "label": "لتر ازرق",
+     "image": "/uploads/s213.jpg",
+     "price": 45,
+     "label_en": "1 L Blue"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Brill Dish Liquid"
+  },
+  {
+   "src_id": 1005,
+   "category": "المنظفات",
+   "sub": "سائل غسيل الأطباق",
+   "name": "وفير مواعين",
+   "brand": "",
+   "images": [
+    {
+     "url": "/uploads/s214.jpg",
+     "label": "4 لتر"
+    }
+   ],
+   "variants": [
+    {
+     "label": "4 لتر",
+     "image": "/uploads/s214.jpg",
+     "price": 125,
+     "label_en": "4 L"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Wafeer Dish Liquid"
+  },
+  {
+   "src_id": 1006,
+   "category": "المنظفات",
+   "sub": "كلور ومزيلات بقع",
+   "name": "كلوريل أخضر",
+   "brand": "",
+   "images": [
+    {
+     "url": "/uploads/s215.jpg",
+     "label": "كلوريل اخضر 4لتر بالصنوبر"
+    }
+   ],
+   "variants": [
+    {
+     "label": "كلوريل اخضر 4لتر بالصنوبر",
+     "image": "/uploads/s215.jpg",
+     "price": 115,
+     "label_en": "Clorel Green 4 L Pine"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Clorel Green"
+  },
+  {
+   "src_id": 1007,
+   "category": "المنظفات",
+   "sub": "منظفات الحمامات",
+   "name": "سبيد مسلك بلاعات",
+   "brand": "",
+   "images": [
+    {
+     "url": "/uploads/s216.jpg",
+     "label": "سبيد مسلك بلاعات"
+    }
+   ],
+   "variants": [
+    {
+     "label": "سبيد مسلك بلاعات",
+     "image": "/uploads/s216.jpg",
+     "price": 45,
+     "label_en": "Speed Drain Opener"
+    }
+   ],
+   "hidden": false,
+   "admin_note": "",
+   "name_en": "Speed Drain Opener"
+  }
+ ],
+ "cat_en": {
+  "المنظفات": "Detergents & Cleaners",
+  "الورقيات": "Paper Products",
+  "مستحضرات التجميل": "Cosmetics",
+  "أقراص وكبسولات غسالة": "Washer Tablets & Capsules",
+  "بخور وطاردات ناموس": "Incense & Mosquito Repellents",
+  "سائل استحمام (شاور)": "Shower Gel",
+  "سائل غسيل الأطباق": "Dish Liquid",
+  "سجاد وغسيل": "Carpet & Laundry",
+  "صابون سائل وهاند واش": "Liquid Soap & Hand Wash",
+  "صابون قطع": "Bar Soap",
+  "كلور ومزيلات بقع": "Bleach & Stain Removers",
+  "مبيدات وطاردات حشرات": "Insecticides & Repellents",
+  "مزيلات الدهون": "Degreasers",
+  "مساحيق وغسيل ملابس": "Laundry Powders & Liquids",
+  "مطهرات ومعطرات": "Disinfectants & Air Fresheners",
+  "ملمعات الخشب": "Wood Polish",
+  "منظفات الأرضيات": "Floor Cleaners",
+  "منظفات الحمامات": "Bathroom Cleaners",
+  "منظفات الزجاج": "Glass Cleaners",
+  "منعم ومعطر ملابس": "Fabric Softeners",
+  "منظفات المطبخ": "Kitchen Cleaners",
+  "مناديل تواليت": "Toilet Paper",
+  "مناديل مطبخ": "Kitchen Paper Towels",
+  "مناديل وجه": "Facial Tissues",
+  "مناديل مبللة": "Wet Wipes",
+  "فوط سفرة": "Table Napkins",
+  "أكياس ورقية": "Paper Bags",
+  "العناية بالبشرة": "Skin Care",
+  "الشامبو والبلسم": "Shampoo & Conditioner",
+  "كريمات الجسم": "Body Creams",
+  "مزيلات العرق": "Deodorants",
+  "العناية بالشعر": "Hair Care",
+  "مستحضرات المكياج": "Makeup",
+  "العطور": "Perfumes",
+  "أدوات العناية الشخصية": "Personal Care Tools"
+ }
+}
